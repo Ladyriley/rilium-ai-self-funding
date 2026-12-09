@@ -50,6 +50,6 @@ This is a format preview, **not a live transaction, lead, or earnings record**. 
 
 ## Purchase and installation
 
-**Agensi purchase link: pending submission and approval.** The intended one-time price is **$5**; it is not active until the listing is published. Once live, this README will link to the verified purchase page. Install the purchased ai-self-funding folder in a compatible agent's skills directory or provide its SKILL.md as instructions.
+**Agensi purchase link: submitted for review; purchase link follows approval.** The intended one-time price is **$5**; it is not active until the listing is published. Once live, this README will link to the verified purchase page. Install the purchased ai-self-funding folder in a compatible agent's skills directory or provide its SKILL.md as instructions.
 
 The complete paid SKILL.md and commercial resources are intentionally excluded from this public repository. No earnings guarantee. © 2026 RILIUM. All rights reserved.
